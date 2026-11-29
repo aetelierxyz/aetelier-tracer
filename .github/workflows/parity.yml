@@ -9,7 +9,7 @@ permissions:
 jobs:
   host-mounts:
     name: the export, the frozen replay and the golden ledger must exist on the runner host
-    if: github.repository == 'IteraLabs/aetelier-tracer'
+    if: github.repository == 'aetelierxyz/aetelier-tracer'
     runs-on: [self-hosted, linux-amd64]
     env:
       FILLS_DIR: ${{ vars.TRACER_FILLS_DIR }}
@@ -54,7 +54,7 @@ jobs:
 
   full-gates:
     name: full parity gates over the private study export
-    if: github.repository == 'IteraLabs/aetelier-tracer'
+    if: github.repository == 'aetelierxyz/aetelier-tracer'
     needs: host-mounts
     runs-on: [self-hosted, linux-amd64]
     container:
